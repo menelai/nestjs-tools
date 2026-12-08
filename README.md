@@ -47,11 +47,14 @@ paginate<T>(
 ): Promise<Pagination<T>>
 ```
 
-Используется как обертка функции `paginate` модуля `nestjs-typeorm-paginate`.
+Поддерживает TypeORM `^0.3.22` и `^1`. Не зависит от `nestjs-typeorm-paginate`; возвращаемая структура `{items, meta}` совместима с его типом `Pagination<T>`.
+
 * `T` — тип сущности TypeORM
 * `builder` — запрос
-* `pagination` — опции пагинации из модуля `nestjs-typeorm-paginate`
+* `pagination` — опции пагинации (`PaginationOptions`: `page`, `limit`); `limit === 0` — без ограничения количества
 * `callbackAfterCount` — промежуточное действие после подсчета количества. Например, можно установить addOrderBy, не нужное в счете.
+
+`meta` содержит `currentPage`, `itemCount`, `itemsPerPage`, `totalItems`, `totalPages`.
 
 ## Классы
 
