@@ -1,3 +1,15 @@
+# [2.0.0](https://github.com/menelai/nestjs-tools/compare/v1.3.1...v2.0.0) (2026-12-08)
+
+
+### Features
+
+* typeorm ^1 support ([30ce6c5](https://github.com/menelai/nestjs-tools/commit/30ce6c55edebaa2acbfe099f36dbb45203b03807))
+
+
+### BREAKING CHANGES
+
+* typeorm ^1 support
+
 ## [1.3.1](https://github.com/menelai/nestjs-tools/compare/v1.3.0...v1.3.1) (2025-04-21)
 
 
